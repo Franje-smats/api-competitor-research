@@ -19953,7 +19953,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-11-28",
+      "checked": "2026-11-29",
       "indexDate": "2026-11-23",
       "id": 1177
     },
@@ -20905,7 +20905,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-11-28",
+      "checked": "2026-11-29",
       "indexDate": "2026-11-25",
       "id": 1233
     },
@@ -21245,7 +21245,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-11-28",
+      "checked": "2026-11-29",
       "indexDate": "2026-11-27",
       "id": 1253
     },
@@ -21384,6 +21384,23 @@
       "checked": "2026-11-29",
       "indexDate": "2026-11-27",
       "id": 1261
+    },
+    {
+      "competitor": "The Urban Developer",
+      "type": "Mention",
+      "title": "Wilson Wins, Victoria’s Property Reset Begins - The Urban Developer",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjlGRURsbkd2ckRNTzJEYkhTUkl3MFR5SXBKckhYdkQ0RTRELUJ1Z05pNmg1YmNFdFZsTTJUdXRGWHl3d0hhVFRSM04yc2FWc05LUks1Ty12eHB3cThiTWZMVTFzT3VmLXEtdjIxVnQ3V3JrWXp6ODVRX1ZuZGk2bExwaERTSHRtUDNGOFU0OU1aS2hkTlE4?oc=5",
+      "date": null,
+      "dateStatus": "Unverified",
+      "dateBasis": "News index timestamp; original page date not verified",
+      "category": "",
+      "sourceType": "Indexed news · Needs review",
+      "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
+      "opportunity": "",
+      "reviewStatus": "Metadata only",
+      "checked": "2026-11-29",
+      "indexDate": "2026-11-28",
+      "id": 1262
     }
   ],
   "crawlLog": [
@@ -21877,8 +21894,8 @@
     }
   ],
   "lastRefresh": {
-    "attemptedAt": "2026-11-29T03:15:02+08:00",
-    "status": "ok",
+    "attemptedAt": "2026-11-29T08:59:09+08:00",
+    "status": "partial",
     "added": 1,
     "sources": [
       {
@@ -21897,12 +21914,12 @@
         "source": "Property Update",
         "status": "ok",
         "observed": 80,
-        "added": 1
+        "added": 0
       },
       {
         "source": "Domain",
-        "status": "ok",
-        "observed": 10,
+        "status": "error",
+        "error": "HTTP Error 403: Forbidden",
         "added": 0
       },
       {
@@ -21920,14 +21937,14 @@
       {
         "source": "Public news discovery",
         "status": "ok",
-        "observed": 43,
-        "added": 0
+        "observed": 46,
+        "added": 1
       }
     ],
     "schedule": "Daily 04:00 Asia/Manila",
     "provider": "GitHub Actions"
   },
-  "lastSuccessfulRefresh": "2026-11-29T03:15:02+08:00",
+  "lastSuccessfulRefresh": "2026-11-29T08:59:09+08:00",
   "competitors": [
     {
       "name": "Smart Property Investment",
