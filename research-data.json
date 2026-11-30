@@ -3255,7 +3255,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-11-27",
+      "checked": "2026-11-30",
       "originalDateText": "2026-10-24",
       "id": 193
     },
@@ -3542,7 +3542,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-11-26",
+      "checked": "2026-11-30",
       "originalDateText": "2026-10-20",
       "id": 210
     },
@@ -21894,7 +21894,7 @@
     }
   ],
   "lastRefresh": {
-    "attemptedAt": "2026-11-30T03:40:02+08:00",
+    "attemptedAt": "2026-11-30T09:45:16+08:00",
     "status": "ok",
     "added": 0,
     "sources": [
@@ -21937,14 +21937,14 @@
       {
         "source": "Public news discovery",
         "status": "ok",
-        "observed": 42,
+        "observed": 41,
         "added": 0
       }
     ],
     "schedule": "Daily 04:00 Asia/Manila",
     "provider": "GitHub Actions"
   },
-  "lastSuccessfulRefresh": "2026-11-30T03:40:02+08:00",
+  "lastSuccessfulRefresh": "2026-11-30T09:45:16+08:00",
   "competitors": [
     {
       "name": "Smart Property Investment",
