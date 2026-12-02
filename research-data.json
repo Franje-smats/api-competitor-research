@@ -1379,7 +1379,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "id": 76
     },
     {
@@ -2600,7 +2600,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "id": 152
     },
     {
@@ -5351,7 +5351,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "originalDateText": "SEPTEMBER 30 2026",
       "id": 317
     },
@@ -6625,7 +6625,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "originalDateText": "SEPTEMBER 16 2026",
       "id": 392
     },
@@ -7200,7 +7200,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "originalDateText": "SEPTEMBER 09 2026",
       "id": 426
     },
@@ -9934,7 +9934,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "originalDateText": "AUGUST 04 2026",
       "id": 587
     },
@@ -12501,7 +12501,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "originalDateText": "JULY 01 2026",
       "id": 738
     },
@@ -13147,7 +13147,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "originalDateText": "JUNE 24 2026",
       "id": 776
     },
@@ -22332,7 +22332,7 @@
     {
       "competitor": "The Urban Developer",
       "type": "Mention",
-      "title": "Developers Offered $20,000 a Home Under $3.6b NSW Housing Deal - The Urban Developer",
+      "title": "Developers Offered $20,000 a Home Under $3.6bn NSW Housing Deal - The Urban Developer",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVDY1eU9HdGN0dmpja2hJUVZQU2FDamJsaUFUVnhWbnNjMjd5aVZKTllGOEt0WVJ6akNrVFJGUWl4al9KbzQybEtnS3ZtNTVlNlBoNmd0a0lieEVTQ0pLRkppX21aUEo1dFVlN2h4aFJwdWw3UzlXa3NxYXZHU2h5QVpsQ3BlY0Mya3pNM1cyQUdSeE5jNGVtUVpn?oc=5",
       "date": null,
       "dateStatus": "Unverified",
@@ -22413,6 +22413,23 @@
       "checked": "2026-12-02",
       "indexDate": "2026-12-02",
       "id": 1322
+    },
+    {
+      "competitor": "The Urban Developer",
+      "type": "Mention",
+      "title": "Deicorp Wins Hospital Site to Build North Sydney’s Tallest Tower - The Urban Developer",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQlllS1NvZDg0cFRGMk1JV2QyM3MtdjFtRDhOZDdYWHlPY3o2TTY2dHk5bktBamZMRkxJWEdsTU9nWmgxc3V2Rm5uRmtaNjlxNU1XX1AtUXpRSjh1b1g2QXlmRDhDMmZMeHhnaWNlVDU0WGtBZ25zc3FpWXEwTUNMYnhfM2FhYllWU1pVbDNIVWlSZFo3V2FvZXJPVDRpLXA5S1A1aWQ5TzBaTkU?oc=5",
+      "date": null,
+      "dateStatus": "Unverified",
+      "dateBasis": "News index timestamp; original page date not verified",
+      "category": "",
+      "sourceType": "Indexed news · Needs review",
+      "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
+      "opportunity": "",
+      "reviewStatus": "Metadata only",
+      "checked": "2026-12-02",
+      "indexDate": "2026-12-01",
+      "id": 1323
     }
   ],
   "crawlLog": [
@@ -22906,15 +22923,15 @@
     }
   ],
   "lastRefresh": {
-    "attemptedAt": "2026-12-02T17:41:02+08:00",
-    "status": "partial",
-    "added": 21,
+    "attemptedAt": "2026-12-02T23:53:53+08:00",
+    "status": "ok",
+    "added": 1,
     "sources": [
       {
         "source": "Smart Property Investment",
         "status": "ok",
         "observed": 30,
-        "added": 4
+        "added": 0
       },
       {
         "source": "Your Investment Property",
@@ -22926,12 +22943,12 @@
         "source": "Property Update",
         "status": "ok",
         "observed": 80,
-        "added": 1
+        "added": 0
       },
       {
         "source": "Domain",
-        "status": "error",
-        "error": "HTTP Error 403: Forbidden",
+        "status": "ok",
+        "observed": 10,
         "added": 0
       },
       {
@@ -22944,19 +22961,19 @@
         "source": "SQM Research",
         "status": "ok",
         "observed": 28,
-        "added": 1
+        "added": 0
       },
       {
         "source": "Public news discovery",
         "status": "ok",
-        "observed": 59,
-        "added": 15
+        "observed": 54,
+        "added": 1
       }
     ],
     "schedule": "Daily 04:00 Asia/Manila",
     "provider": "GitHub Actions"
   },
-  "lastSuccessfulRefresh": "2026-12-02T17:41:02+08:00",
+  "lastSuccessfulRefresh": "2026-12-02T23:53:53+08:00",
   "competitors": [
     {
       "name": "Smart Property Investment",
