@@ -22463,7 +22463,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "indexDate": "2026-11-30",
       "id": 1326
     },
@@ -23146,6 +23146,23 @@
       "checked": "2026-12-05",
       "indexDate": "2026-12-04",
       "id": 1366
+    },
+    {
+      "competitor": "Smart Property Investment",
+      "type": "Mention",
+      "title": "THE PROPERTY NERDS: 18 years in $3.1m equity - Smart Property Investment",
+      "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxPaVBMd3pnNTNvYXc3UHlZeTlGdVZsblFMVEo3SG5wM1lOeFVGZjlIUzBUMG05bE9UVjhNRW1KOGhUUUNEXzlMRDlkX2ZMU0s5NnE5WW1QbFdudE5STEJYdHlhUG44a1lscTk1Q3RTSG5BSkVkVDRhUVhGMTdIdC1MWWw1SktKWERaR0RQQVI5U1V1YTExa0pBNUFpNnlDSl85bkpucnJMLURxb3hVdTRzMUc4bHQydklZWlBicHBmdFF4NXhhU0tSV294MDM5MVYwOHpYUVhweUpTYWFJQkliYUZmRmhyR1RwdFRnM2ZfWXR0MmxQRndfSmhjOVJEQ2JLUVFkMS02cTVYcFhsMTNpNDZ0SWlaZnlRWjg0alNBMG04cnFwR19YSjF5dTZNdUFKY1ZyRnJLRl82VjVpZHpJZmNVbWtPZ1ZZY2lLRnZfVFhYcEtnUUxoMHZ2aFhkOVVTTjY3dHRpWkZIeVk2NlJGX25rUl9remZrOElHb2R4Nmt5d1RtYjJ1akNodW9INXJMUXl0dnk0QVJaVVd4VUh4STdKMm9ldmE1bmNobVcxZUUxLW1YOC1KSXZCOWpZR0lpdkRGcFRydEkxV2xwSElaaG8wWjlYci01ZUpUMjJVU1hkRkZPWG1xa3NRMA?oc=5",
+      "date": null,
+      "dateStatus": "Unverified",
+      "dateBasis": "News index timestamp; original page date not verified",
+      "category": "",
+      "sourceType": "Indexed news · Needs review",
+      "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
+      "opportunity": "",
+      "reviewStatus": "Metadata only",
+      "checked": "2026-12-05",
+      "indexDate": "2026-11-30",
+      "id": 1367
     }
   ],
   "crawlLog": [
@@ -23639,9 +23656,9 @@
     }
   ],
   "lastRefresh": {
-    "attemptedAt": "2026-12-05T04:01:39+08:00",
+    "attemptedAt": "2026-12-05T10:11:29+08:00",
     "status": "partial",
-    "added": 13,
+    "added": 1,
     "sources": [
       {
         "source": "Smart Property Investment",
@@ -23659,7 +23676,7 @@
         "source": "Property Update",
         "status": "ok",
         "observed": 80,
-        "added": 3
+        "added": 0
       },
       {
         "source": "Domain",
@@ -23677,19 +23694,19 @@
         "source": "SQM Research",
         "status": "ok",
         "observed": 29,
-        "added": 1
+        "added": 0
       },
       {
         "source": "Public news discovery",
         "status": "ok",
         "observed": 54,
-        "added": 9
+        "added": 1
       }
     ],
     "schedule": "Daily 04:00 Asia/Manila",
     "provider": "GitHub Actions"
   },
-  "lastSuccessfulRefresh": "2026-12-05T04:01:39+08:00",
+  "lastSuccessfulRefresh": "2026-12-05T10:11:29+08:00",
   "competitors": [
     {
       "name": "Smart Property Investment",
