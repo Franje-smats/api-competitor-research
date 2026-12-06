@@ -23688,9 +23688,9 @@
     }
   ],
   "lastRefresh": {
-    "attemptedAt": "2026-12-06T03:38:56+08:00",
+    "attemptedAt": "2026-12-06T09:23:50+08:00",
     "status": "partial",
-    "added": 2,
+    "added": 0,
     "sources": [
       {
         "source": "Smart Property Investment",
@@ -23708,7 +23708,7 @@
         "source": "Property Update",
         "status": "ok",
         "observed": 80,
-        "added": 2
+        "added": 0
       },
       {
         "source": "Domain",
@@ -23731,14 +23731,14 @@
       {
         "source": "Public news discovery",
         "status": "ok",
-        "observed": 46,
+        "observed": 45,
         "added": 0
       }
     ],
     "schedule": "Daily 04:00 Asia/Manila",
     "provider": "GitHub Actions"
   },
-  "lastSuccessfulRefresh": "2026-12-06T03:38:56+08:00",
+  "lastSuccessfulRefresh": "2026-12-06T09:23:50+08:00",
   "competitors": [
     {
       "name": "Smart Property Investment",
