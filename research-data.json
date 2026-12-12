@@ -1,6 +1,6 @@
 {
   "coverageStart": "2026-06-01",
-  "coverageEnd": "2026-12-11",
+  "coverageEnd": "2026-12-12",
   "collectedAt": "2026-10-26",
   "coverage": [
     {
@@ -38,8 +38,8 @@
         "2026-08": 56,
         "2026-09": 65,
         "2026-10": 61,
-        "2026-11": 62,
-        "2026-12": 39
+        "2026-11": 61,
+        "2026-12": 40
       }
     },
     {
@@ -162,6 +162,22 @@
   ],
   "records": [
     {
+      "competitor": "Property Update",
+      "type": "Article",
+      "title": "Melbourne housing market update [video] | December 2026",
+      "url": "https://propertyupdate.com.au/melbourne-housing-market-update-video/",
+      "date": "2026-12-12",
+      "dateStatus": "Verified",
+      "dateBasis": "Publisher archive",
+      "category": "news and features",
+      "sourceType": "Owned",
+      "summary": "",
+      "opportunity": "",
+      "reviewStatus": "Metadata only",
+      "checked": "2026-12-12",
+      "id": 1
+    },
+    {
       "competitor": "Your Investment Property",
       "type": "Article",
       "title": "One in four new homes has a water leak at handover",
@@ -175,7 +191,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-11",
-      "id": 1
+      "id": 2
     },
     {
       "competitor": "Property Update",
@@ -190,8 +206,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 2
+      "checked": "2026-12-12",
+      "id": 3
     },
     {
       "competitor": "Property Update",
@@ -206,8 +222,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 3
+      "checked": "2026-12-12",
+      "id": 4
     },
     {
       "competitor": "Your Investment Property",
@@ -223,7 +239,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-10",
-      "id": 4
+      "id": 5
     },
     {
       "competitor": "Property Update",
@@ -238,8 +254,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 5
+      "checked": "2026-12-12",
+      "id": 6
     },
     {
       "competitor": "Smart Property Investment",
@@ -254,8 +270,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 6
+      "checked": "2026-12-12",
+      "id": 7
     },
     {
       "competitor": "Smart Property Investment",
@@ -270,8 +286,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 7
+      "checked": "2026-12-12",
+      "id": 8
     },
     {
       "competitor": "Smart Property Investment",
@@ -286,8 +302,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 8
+      "checked": "2026-12-12",
+      "id": 9
     },
     {
       "competitor": "Property Update",
@@ -302,8 +318,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 9
+      "checked": "2026-12-12",
+      "id": 10
     },
     {
       "competitor": "Property Update",
@@ -318,8 +334,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 10
+      "checked": "2026-12-12",
+      "id": 11
     },
     {
       "competitor": "Property Update",
@@ -334,8 +350,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 11
+      "checked": "2026-12-12",
+      "id": 12
     },
     {
       "competitor": "Property Update",
@@ -350,8 +366,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 12
+      "checked": "2026-12-12",
+      "id": 13
     },
     {
       "competitor": "Smart Property Investment",
@@ -366,8 +382,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 13
+      "checked": "2026-12-12",
+      "id": 14
     },
     {
       "competitor": "Smart Property Investment",
@@ -382,8 +398,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 14
+      "checked": "2026-12-12",
+      "id": 15
     },
     {
       "competitor": "Smart Property Investment",
@@ -398,8 +414,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 15
+      "checked": "2026-12-12",
+      "id": 16
     },
     {
       "competitor": "Your Investment Property",
@@ -415,7 +431,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-10",
-      "id": 16
+      "id": 17
     },
     {
       "competitor": "Property Update",
@@ -430,8 +446,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 17
+      "checked": "2026-12-12",
+      "id": 18
     },
     {
       "competitor": "realestate.com.au",
@@ -447,7 +463,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-10",
-      "id": 18
+      "id": 19
     },
     {
       "competitor": "Property Update",
@@ -462,8 +478,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 19
+      "checked": "2026-12-12",
+      "id": 20
     },
     {
       "competitor": "Property Update",
@@ -478,9 +494,9 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-29",
-      "id": 20
+      "id": 21
     },
     {
       "competitor": "Smart Property Investment",
@@ -495,8 +511,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 21
+      "checked": "2026-12-12",
+      "id": 22
     },
     {
       "competitor": "Smart Property Investment",
@@ -511,8 +527,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 22
+      "checked": "2026-12-12",
+      "id": 23
     },
     {
       "competitor": "Smart Property Investment",
@@ -527,8 +543,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 23
+      "checked": "2026-12-12",
+      "id": 24
     },
     {
       "competitor": "Smart Property Investment",
@@ -543,8 +559,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 24
+      "checked": "2026-12-12",
+      "id": 25
     },
     {
       "competitor": "Property Update",
@@ -559,8 +575,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 25
+      "checked": "2026-12-12",
+      "id": 26
     },
     {
       "competitor": "SQM Research",
@@ -575,8 +591,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 26
+      "checked": "2026-12-12",
+      "id": 27
     },
     {
       "competitor": "Property Update",
@@ -591,9 +607,9 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-19",
-      "id": 27
+      "id": 28
     },
     {
       "competitor": "Property Update",
@@ -608,8 +624,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 28
+      "checked": "2026-12-12",
+      "id": 29
     },
     {
       "competitor": "Property Update",
@@ -624,8 +640,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 29
+      "checked": "2026-12-12",
+      "id": 30
     },
     {
       "competitor": "Property Update",
@@ -640,8 +656,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 30
+      "checked": "2026-12-12",
+      "id": 31
     },
     {
       "competitor": "Property Update",
@@ -656,9 +672,9 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-26",
-      "id": 31
+      "id": 32
     },
     {
       "competitor": "Property Update",
@@ -674,7 +690,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-11",
-      "id": 32
+      "id": 33
     },
     {
       "competitor": "Smart Property Investment",
@@ -689,8 +705,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 33
+      "checked": "2026-12-12",
+      "id": 34
     },
     {
       "competitor": "Smart Property Investment",
@@ -705,8 +721,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 34
+      "checked": "2026-12-12",
+      "id": 35
     },
     {
       "competitor": "Smart Property Investment",
@@ -721,8 +737,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 35
+      "checked": "2026-12-12",
+      "id": 36
     },
     {
       "competitor": "Smart Property Investment",
@@ -737,8 +753,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 36
+      "checked": "2026-12-12",
+      "id": 37
     },
     {
       "competitor": "Smart Property Investment",
@@ -753,8 +769,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 37
+      "checked": "2026-12-12",
+      "id": 38
     },
     {
       "competitor": "Your Investment Property",
@@ -770,7 +786,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-08",
-      "id": 38
+      "id": 39
     },
     {
       "competitor": "Property Update",
@@ -785,8 +801,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 39
+      "checked": "2026-12-12",
+      "id": 40
     },
     {
       "competitor": "Property Update",
@@ -801,8 +817,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 40
+      "checked": "2026-12-12",
+      "id": 41
     },
     {
       "competitor": "Property Update",
@@ -817,8 +833,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 41
+      "checked": "2026-12-12",
+      "id": 42
     },
     {
       "competitor": "Property Update",
@@ -833,8 +849,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 42
+      "checked": "2026-12-12",
+      "id": 43
     },
     {
       "competitor": "Property Update",
@@ -849,8 +865,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 43
+      "checked": "2026-12-12",
+      "id": 44
     },
     {
       "competitor": "Property Update",
@@ -867,7 +883,7 @@
       "reviewStatus": "Metadata only",
       "checked": "2026-12-11",
       "originalDateText": "2026-10-24",
-      "id": 44
+      "id": 45
     },
     {
       "competitor": "Property Update",
@@ -882,8 +898,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 45
+      "checked": "2026-12-12",
+      "id": 46
     },
     {
       "competitor": "Property Update",
@@ -898,8 +914,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 46
+      "checked": "2026-12-12",
+      "id": 47
     },
     {
       "competitor": "Property Update",
@@ -914,8 +930,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 47
+      "checked": "2026-12-12",
+      "id": 48
     },
     {
       "competitor": "Property Update",
@@ -930,8 +946,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 48
+      "checked": "2026-12-12",
+      "id": 49
     },
     {
       "competitor": "Property Update",
@@ -946,8 +962,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 49
+      "checked": "2026-12-12",
+      "id": 50
     },
     {
       "competitor": "Property Update",
@@ -962,9 +978,9 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-04",
-      "id": 50
+      "id": 51
     },
     {
       "competitor": "Property Update",
@@ -979,8 +995,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 51
+      "checked": "2026-12-12",
+      "id": 52
     },
     {
       "competitor": "Property Update",
@@ -996,7 +1012,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-07",
-      "id": 52
+      "id": 53
     },
     {
       "competitor": "Property Update",
@@ -1012,7 +1028,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-07",
-      "id": 53
+      "id": 54
     },
     {
       "competitor": "realestate.com.au",
@@ -1028,7 +1044,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-03",
-      "id": 54
+      "id": 55
     },
     {
       "competitor": "Smart Property Investment",
@@ -1043,8 +1059,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 55
+      "checked": "2026-12-12",
+      "id": 56
     },
     {
       "competitor": "Smart Property Investment",
@@ -1059,8 +1075,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 56
+      "checked": "2026-12-12",
+      "id": 57
     },
     {
       "competitor": "Smart Property Investment",
@@ -1075,8 +1091,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 57
+      "checked": "2026-12-12",
+      "id": 58
     },
     {
       "competitor": "SQM Research",
@@ -1091,8 +1107,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 58
+      "checked": "2026-12-12",
+      "id": 59
     },
     {
       "competitor": "Domain",
@@ -1108,7 +1124,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-11",
-      "id": 59
+      "id": 60
     },
     {
       "competitor": "Property Update",
@@ -1123,8 +1139,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 60
+      "checked": "2026-12-12",
+      "id": 61
     },
     {
       "competitor": "Property Update",
@@ -1139,8 +1155,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 61
+      "checked": "2026-12-12",
+      "id": 62
     },
     {
       "competitor": "Smart Property Investment",
@@ -1155,8 +1171,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 62
+      "checked": "2026-12-12",
+      "id": 63
     },
     {
       "competitor": "Smart Property Investment",
@@ -1171,8 +1187,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 63
+      "checked": "2026-12-12",
+      "id": 64
     },
     {
       "competitor": "Smart Property Investment",
@@ -1187,8 +1203,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 64
+      "checked": "2026-12-12",
+      "id": 65
     },
     {
       "competitor": "Smart Property Investment",
@@ -1203,8 +1219,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 65
+      "checked": "2026-12-12",
+      "id": 66
     },
     {
       "competitor": "Property Update",
@@ -1219,9 +1235,9 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-02",
-      "id": 66
+      "id": 67
     },
     {
       "competitor": "Property Update",
@@ -1236,8 +1252,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 67
+      "checked": "2026-12-12",
+      "id": 68
     },
     {
       "competitor": "realestate.com.au",
@@ -1253,7 +1269,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 68
+      "id": 69
     },
     {
       "competitor": "realestate.com.au",
@@ -1269,7 +1285,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 69
+      "id": 70
     },
     {
       "competitor": "Your Investment Property",
@@ -1285,7 +1301,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 70
+      "id": 71
     },
     {
       "competitor": "Property Update",
@@ -1300,8 +1316,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 71
+      "checked": "2026-12-12",
+      "id": 72
     },
     {
       "competitor": "Property Update",
@@ -1316,8 +1332,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 72
+      "checked": "2026-12-12",
+      "id": 73
     },
     {
       "competitor": "Property Update",
@@ -1333,7 +1349,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-07",
-      "id": 73
+      "id": 74
     },
     {
       "competitor": "Smart Property Investment",
@@ -1348,8 +1364,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 74
+      "checked": "2026-12-12",
+      "id": 75
     },
     {
       "competitor": "Smart Property Investment",
@@ -1364,8 +1380,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 75
+      "checked": "2026-12-12",
+      "id": 76
     },
     {
       "competitor": "Smart Property Investment",
@@ -1380,8 +1396,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 76
+      "checked": "2026-12-12",
+      "id": 77
     },
     {
       "competitor": "Smart Property Investment",
@@ -1396,8 +1412,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 77
+      "checked": "2026-12-12",
+      "id": 78
     },
     {
       "competitor": "SQM Research",
@@ -1412,8 +1428,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 78
+      "checked": "2026-12-12",
+      "id": 79
     },
     {
       "competitor": "Smart Property Investment",
@@ -1428,8 +1444,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 79
+      "checked": "2026-12-12",
+      "id": 80
     },
     {
       "competitor": "Smart Property Investment",
@@ -1444,8 +1460,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 80
+      "checked": "2026-12-12",
+      "id": 81
     },
     {
       "competitor": "Smart Property Investment",
@@ -1460,8 +1476,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 81
+      "checked": "2026-12-12",
+      "id": 82
     },
     {
       "competitor": "Smart Property Investment",
@@ -1476,8 +1492,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 82
+      "checked": "2026-12-12",
+      "id": 83
     },
     {
       "competitor": "Property Update",
@@ -1492,8 +1508,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 83
+      "checked": "2026-12-12",
+      "id": 84
     },
     {
       "competitor": "Property Update",
@@ -1508,8 +1524,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 84
+      "checked": "2026-12-12",
+      "id": 85
     },
     {
       "competitor": "SQM Research",
@@ -1524,8 +1540,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 85
+      "checked": "2026-12-12",
+      "id": 86
     },
     {
       "competitor": "Property Update",
@@ -1541,7 +1557,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-02",
-      "id": 86
+      "id": 87
     },
     {
       "competitor": "Property Update",
@@ -1556,9 +1572,9 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-29",
-      "id": 87
+      "id": 88
     },
     {
       "competitor": "Property Update",
@@ -1574,7 +1590,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 88
+      "id": 89
     },
     {
       "competitor": "Property Update",
@@ -1590,7 +1606,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 89
+      "id": 90
     },
     {
       "competitor": "Property Update",
@@ -1606,7 +1622,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-02",
-      "id": 90
+      "id": 91
     },
     {
       "competitor": "realestate.com.au",
@@ -1622,7 +1638,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-27",
-      "id": 91
+      "id": 92
     },
     {
       "competitor": "Smart Property Investment",
@@ -1638,7 +1654,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-10",
-      "id": 92
+      "id": 93
     },
     {
       "competitor": "Smart Property Investment",
@@ -1654,7 +1670,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-10",
-      "id": 93
+      "id": 94
     },
     {
       "competitor": "Smart Property Investment",
@@ -1670,7 +1686,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-10",
-      "id": 94
+      "id": 95
     },
     {
       "competitor": "Smart Property Investment",
@@ -1686,7 +1702,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-09",
-      "id": 95
+      "id": 96
     },
     {
       "competitor": "Your Investment Property",
@@ -1702,7 +1718,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-28",
-      "id": 96
+      "id": 97
     },
     {
       "competitor": "Property Update",
@@ -1718,7 +1734,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-02",
-      "id": 97
+      "id": 98
     },
     {
       "competitor": "Property Update",
@@ -1734,7 +1750,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-30",
-      "id": 98
+      "id": 99
     },
     {
       "competitor": "Property Update",
@@ -1749,8 +1765,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 99
+      "checked": "2026-12-12",
+      "id": 100
     },
     {
       "competitor": "Your Investment Property",
@@ -1766,7 +1782,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-26",
-      "id": 100
+      "id": 101
     },
     {
       "competitor": "Property Update",
@@ -1782,7 +1798,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 101
+      "id": 102
     },
     {
       "competitor": "Property Update",
@@ -1798,7 +1814,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-30",
-      "id": 102
+      "id": 103
     },
     {
       "competitor": "Property Update",
@@ -1814,7 +1830,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-30",
-      "id": 103
+      "id": 104
     },
     {
       "competitor": "Property Update",
@@ -1830,7 +1846,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-30",
-      "id": 104
+      "id": 105
     },
     {
       "competitor": "Smart Property Investment",
@@ -1846,7 +1862,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-09",
-      "id": 105
+      "id": 106
     },
     {
       "competitor": "Smart Property Investment",
@@ -1862,7 +1878,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-09",
-      "id": 106
+      "id": 107
     },
     {
       "competitor": "Smart Property Investment",
@@ -1878,7 +1894,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-08",
-      "id": 107
+      "id": 108
     },
     {
       "competitor": "Smart Property Investment",
@@ -1894,7 +1910,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-08",
-      "id": 108
+      "id": 109
     },
     {
       "competitor": "Property Update",
@@ -1910,7 +1926,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-30",
-      "id": 109
+      "id": 110
     },
     {
       "competitor": "Property Update",
@@ -1926,7 +1942,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-30",
-      "id": 110
+      "id": 111
     },
     {
       "competitor": "Property Update",
@@ -1942,7 +1958,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-29",
-      "id": 111
+      "id": 112
     },
     {
       "competitor": "Smart Property Investment",
@@ -1958,7 +1974,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-08",
-      "id": 112
+      "id": 113
     },
     {
       "competitor": "Smart Property Investment",
@@ -1974,7 +1990,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-07",
-      "id": 113
+      "id": 114
     },
     {
       "competitor": "SQM Research",
@@ -1989,8 +2005,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 114
+      "checked": "2026-12-12",
+      "id": 115
     },
     {
       "competitor": "Your Investment Property",
@@ -2006,7 +2022,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-23",
-      "id": 115
+      "id": 116
     },
     {
       "competitor": "Property Update",
@@ -2022,7 +2038,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-30",
-      "id": 116
+      "id": 117
     },
     {
       "competitor": "Property Update",
@@ -2038,7 +2054,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-28",
-      "id": 117
+      "id": 118
     },
     {
       "competitor": "Property Update",
@@ -2054,7 +2070,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-28",
-      "id": 118
+      "id": 119
     },
     {
       "competitor": "Smart Property Investment",
@@ -2070,7 +2086,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-07",
-      "id": 119
+      "id": 120
     },
     {
       "competitor": "Smart Property Investment",
@@ -2086,7 +2102,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-07",
-      "id": 120
+      "id": 121
     },
     {
       "competitor": "Smart Property Investment",
@@ -2102,7 +2118,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-07",
-      "id": 121
+      "id": 122
     },
     {
       "competitor": "Smart Property Investment",
@@ -2118,7 +2134,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-07",
-      "id": 122
+      "id": 123
     },
     {
       "competitor": "Property Update",
@@ -2134,7 +2150,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 123
+      "id": 124
     },
     {
       "competitor": "Property Update",
@@ -2150,7 +2166,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-25",
-      "id": 124
+      "id": 125
     },
     {
       "competitor": "Property Update",
@@ -2166,7 +2182,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-30",
-      "id": 125
+      "id": 126
     },
     {
       "competitor": "Property Update",
@@ -2182,7 +2198,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-25",
-      "id": 126
+      "id": 127
     },
     {
       "competitor": "Your Investment Property",
@@ -2198,7 +2214,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-21",
-      "id": 127
+      "id": 128
     },
     {
       "competitor": "Property Update",
@@ -2214,7 +2230,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-29",
-      "id": 128
+      "id": 129
     },
     {
       "competitor": "Property Update",
@@ -2230,7 +2246,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-27",
-      "id": 129
+      "id": 130
     },
     {
       "competitor": "Property Update",
@@ -2246,7 +2262,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-26",
-      "id": 130
+      "id": 131
     },
     {
       "competitor": "Domain",
@@ -2262,7 +2278,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-11",
-      "id": 131
+      "id": 132
     },
     {
       "competitor": "Your Investment Property",
@@ -2278,7 +2294,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-19",
-      "id": 132
+      "id": 133
     },
     {
       "competitor": "Smart Property Investment",
@@ -2294,7 +2310,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-07",
-      "id": 133
+      "id": 134
     },
     {
       "competitor": "Smart Property Investment",
@@ -2310,7 +2326,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-02",
-      "id": 134
+      "id": 135
     },
     {
       "competitor": "Smart Property Investment",
@@ -2326,7 +2342,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-02",
-      "id": 135
+      "id": 136
     },
     {
       "competitor": "Smart Property Investment",
@@ -2342,7 +2358,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-02",
-      "id": 136
+      "id": 137
     },
     {
       "competitor": "Your Investment Property",
@@ -2358,7 +2374,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-18",
-      "id": 137
+      "id": 138
     },
     {
       "competitor": "Property Update",
@@ -2374,7 +2390,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-26",
-      "id": 138
+      "id": 139
     },
     {
       "competitor": "Property Update",
@@ -2389,8 +2405,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 139
+      "checked": "2026-12-12",
+      "id": 140
     },
     {
       "competitor": "Property Update",
@@ -2405,8 +2421,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 140
+      "checked": "2026-12-12",
+      "id": 141
     },
     {
       "competitor": "realestate.com.au",
@@ -2422,7 +2438,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-18",
-      "id": 141
+      "id": 142
     },
     {
       "competitor": "Smart Property Investment",
@@ -2438,7 +2454,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 142
+      "id": 143
     },
     {
       "competitor": "Smart Property Investment",
@@ -2454,7 +2470,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 143
+      "id": 144
     },
     {
       "competitor": "Smart Property Investment",
@@ -2470,7 +2486,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 144
+      "id": 145
     },
     {
       "competitor": "Property Update",
@@ -2486,7 +2502,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-24",
-      "id": 145
+      "id": 146
     },
     {
       "competitor": "SQM Research",
@@ -2501,8 +2517,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 146
+      "checked": "2026-12-12",
+      "id": 147
     },
     {
       "competitor": "Smart Property Investment",
@@ -2518,7 +2534,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 147
+      "id": 148
     },
     {
       "competitor": "Smart Property Investment",
@@ -2534,7 +2550,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 148
+      "id": 149
     },
     {
       "competitor": "Your Investment Property",
@@ -2550,7 +2566,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-16",
-      "id": 149
+      "id": 150
     },
     {
       "competitor": "Property Update",
@@ -2565,8 +2581,8 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 150
+      "checked": "2026-12-12",
+      "id": 151
     },
     {
       "competitor": "Smart Property Investment",
@@ -2582,7 +2598,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 151
+      "id": 152
     },
     {
       "competitor": "Smart Property Investment",
@@ -2598,7 +2614,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 152
+      "id": 153
     },
     {
       "competitor": "Smart Property Investment",
@@ -2614,7 +2630,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-01",
-      "id": 153
+      "id": 154
     },
     {
       "competitor": "Property Update",
@@ -2631,7 +2647,7 @@
       "reviewStatus": "Metadata only",
       "checked": "2026-11-26",
       "originalDateText": "2026-10-18",
-      "id": 154
+      "id": 155
     },
     {
       "competitor": "Property Update",
@@ -2647,7 +2663,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-23",
-      "id": 155
+      "id": 156
     },
     {
       "competitor": "Property Update",
@@ -2663,7 +2679,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-26",
-      "id": 156
+      "id": 157
     },
     {
       "competitor": "Property Update",
@@ -2679,7 +2695,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-11",
-      "id": 157
+      "id": 158
     },
     {
       "competitor": "Property Update",
@@ -2696,7 +2712,7 @@
       "reviewStatus": "Metadata only",
       "checked": "2026-12-11",
       "originalDateText": "2026-10-17",
-      "id": 158
+      "id": 159
     },
     {
       "competitor": "Property Update",
@@ -2713,7 +2729,7 @@
       "reviewStatus": "Metadata only",
       "checked": "2026-11-19",
       "originalDateText": "2026-10-16",
-      "id": 159
+      "id": 160
     },
     {
       "competitor": "Property Update",
@@ -2729,7 +2745,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-20",
-      "id": 160
+      "id": 161
     },
     {
       "competitor": "Property Update",
@@ -2746,7 +2762,7 @@
       "reviewStatus": "Metadata only",
       "checked": "2026-12-11",
       "originalDateText": "2026-10-18",
-      "id": 161
+      "id": 162
     },
     {
       "competitor": "Smart Property Investment",
@@ -2762,7 +2778,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-30",
-      "id": 162
+      "id": 163
     },
     {
       "competitor": "Your Investment Property",
@@ -2778,29 +2794,13 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-11-12",
-      "id": 163
+      "id": 164
     },
     {
       "competitor": "Property Update",
       "type": "Article",
       "title": "Home Rental Markets Tighten Over October | Capital City Home Rent Report",
       "url": "https://propertyupdate.com.au/home-rental-markets-tighten-over-october-capital-city-home-rent-report/",
-      "date": "2026-11-12",
-      "dateStatus": "Verified",
-      "dateBasis": "Publisher archive",
-      "category": "news and features",
-      "sourceType": "Owned",
-      "summary": "",
-      "opportunity": "",
-      "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
-      "id": 164
-    },
-    {
-      "competitor": "Property Update",
-      "type": "Article",
-      "title": "Melbourne housing market update [video] | November 2026",
-      "url": "https://propertyupdate.com.au/melbourne-housing-market-update-video/",
       "date": "2026-11-12",
       "dateStatus": "Verified",
       "dateBasis": "Publisher archive",
@@ -3049,7 +3049,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": 180
     },
     {
@@ -3225,7 +3225,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": 191
     },
     {
@@ -3305,7 +3305,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": 196
     },
     {
@@ -3529,7 +3529,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": 210
     },
     {
@@ -3961,7 +3961,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": 237
     },
     {
@@ -3977,7 +3977,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": 238
     },
     {
@@ -4089,7 +4089,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": 245
     },
     {
@@ -4105,7 +4105,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": 246
     },
     {
@@ -4386,7 +4386,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-24",
       "id": 263
     },
@@ -4403,7 +4403,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-24",
       "id": 264
     },
@@ -4690,7 +4690,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-20",
       "id": 281
     },
@@ -4724,7 +4724,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-20",
       "id": 283
     },
@@ -4792,7 +4792,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-16",
       "id": 287
     },
@@ -5030,7 +5030,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-13",
       "id": 301
     },
@@ -5573,7 +5573,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-07",
       "id": 333
     },
@@ -5590,7 +5590,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-07",
       "id": 334
     },
@@ -5760,7 +5760,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-10-05",
       "id": 344
     },
@@ -6405,7 +6405,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-29",
       "id": 382
     },
@@ -6608,7 +6608,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-26",
       "id": 394
     },
@@ -6778,7 +6778,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-24",
       "id": 404
     },
@@ -7016,7 +7016,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-22",
       "id": 418
     },
@@ -7118,7 +7118,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-21",
       "id": 424
     },
@@ -7203,7 +7203,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-19",
       "id": 429
     },
@@ -7662,7 +7662,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-15",
       "id": 456
     },
@@ -7747,7 +7747,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-14",
       "id": 461
     },
@@ -7831,7 +7831,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-12",
       "id": 466
     },
@@ -7882,7 +7882,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-11",
       "id": 469
     },
@@ -7899,7 +7899,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": 470
     },
     {
@@ -8000,7 +8000,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "id": 476
     },
     {
@@ -8253,7 +8253,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-08",
       "id": 491
     },
@@ -8831,7 +8831,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-09-01",
       "id": 525
     },
@@ -9290,7 +9290,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-08-25",
       "id": 552
     },
@@ -9851,7 +9851,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-08-18",
       "id": 585
     },
@@ -10359,7 +10359,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-08-11",
       "id": 615
     },
@@ -10852,7 +10852,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-08-04",
       "id": 644
     },
@@ -11464,7 +11464,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-07-28",
       "id": 680
     },
@@ -11940,7 +11940,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-07-21",
       "id": 708
     },
@@ -12365,7 +12365,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-07-14",
       "id": 733
     },
@@ -12875,7 +12875,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-07-07",
       "id": 763
     },
@@ -13623,7 +13623,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-06-30",
       "id": 807
     },
@@ -14235,7 +14235,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-06-23",
       "id": 843
     },
@@ -14743,7 +14743,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-06-16",
       "id": 873
     },
@@ -15353,7 +15353,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-06-10",
       "id": 909
     },
@@ -15777,7 +15777,7 @@
       "dateBasis": "Publisher newsletter archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "originalDateText": "2026-06-02",
       "id": 934
     },
@@ -23804,7 +23804,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-06",
       "id": 1407
     },
@@ -23838,7 +23838,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-06",
       "id": 1409
     },
@@ -23855,7 +23855,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-06",
       "id": 1410
     },
@@ -23872,7 +23872,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-07",
       "id": 1411
     },
@@ -23889,7 +23889,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-07",
       "id": 1412
     },
@@ -23906,7 +23906,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-07",
       "id": 1413
     },
@@ -23923,7 +23923,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-07",
       "id": 1414
     },
@@ -23957,7 +23957,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-07",
       "id": 1416
     },
@@ -24008,7 +24008,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-07",
       "id": 1419
     },
@@ -24059,7 +24059,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-07",
       "id": 1422
     },
@@ -24076,7 +24076,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-07",
       "id": 1423
     },
@@ -24093,7 +24093,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-08",
       "id": 1424
     },
@@ -24127,7 +24127,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-07",
       "id": 1426
     },
@@ -24144,7 +24144,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-08",
       "id": 1427
     },
@@ -24161,7 +24161,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-08",
       "id": 1428
     },
@@ -24195,7 +24195,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-08",
       "id": 1430
     },
@@ -24229,7 +24229,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-08",
       "id": 1432
     },
@@ -24280,7 +24280,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-08",
       "id": 1435
     },
@@ -24297,7 +24297,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-08",
       "id": 1436
     },
@@ -24314,7 +24314,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-08",
       "id": 1437
     },
@@ -24331,7 +24331,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-08",
       "id": 1438
     },
@@ -24348,7 +24348,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-08",
       "id": 1439
     },
@@ -24365,7 +24365,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-08",
       "id": 1440
     },
@@ -24389,7 +24389,7 @@
     {
       "competitor": "Your Investment Property",
       "type": "Mention",
-      "title": "Property investors: How long will your buffer last at 4.85% cash rate? - Your Investment Property Magazine",
+      "title": "How long would your cash reserve really last at 4.85%? - Your Investment Property Magazine",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT0JuX19oLTRtSVh1UzQ0WmotVDFyZ1ZHdnpUT1Y0S2JWTUpYUXhBZ1dfck9BR1pQYVdtRDAyOHBwUTlXNGdxRWZDZUl3V1YwbEg3VHJ1em1tT0wtZmJ5Rlp5TElYVE1LRlpEQ0hfSjc3Ym1zdVVYOERkX0Uta2lSSzJEU1FBUWhfNUlqTmx4VV9pQndBaHFreTMyX1JTa0lzVlE1b1RkUnpWNzd2RDhhVTVpTQ?oc=5",
       "date": null,
       "dateStatus": "Unverified",
@@ -24399,7 +24399,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1442
     },
@@ -24416,7 +24416,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1443
     },
@@ -24433,7 +24433,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1444
     },
@@ -24450,7 +24450,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-10",
       "id": 1445
     },
@@ -24467,7 +24467,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1446
     },
@@ -24484,7 +24484,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1447
     },
@@ -24501,7 +24501,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1448
     },
@@ -24518,7 +24518,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1449
     },
@@ -24535,7 +24535,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1450
     },
@@ -24552,7 +24552,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1451
     },
@@ -24569,7 +24569,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1452
     },
@@ -24586,7 +24586,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1453
     },
@@ -24603,7 +24603,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1454
     },
@@ -24620,7 +24620,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1455
     },
@@ -24637,7 +24637,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1456
     },
@@ -24654,7 +24654,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-09",
       "id": 1457
     },
@@ -24688,7 +24688,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-10",
       "id": 1459
     },
@@ -24705,7 +24705,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-10",
       "id": 1460
     },
@@ -24722,7 +24722,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-10",
       "id": 1461
     },
@@ -24739,7 +24739,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-10",
       "id": 1462
     },
@@ -24756,7 +24756,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-10",
       "id": 1463
     },
@@ -24773,7 +24773,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-10",
       "id": 1464
     },
@@ -24790,7 +24790,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-10",
       "id": 1465
     },
@@ -24807,7 +24807,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-10",
       "id": 1466
     },
@@ -24824,7 +24824,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-10",
       "id": 1467
     },
@@ -24841,7 +24841,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-10",
       "id": 1468
     },
@@ -24858,7 +24858,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-11",
       "id": 1469
     },
@@ -24875,7 +24875,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-11",
       "id": 1470
     },
@@ -24892,7 +24892,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-11",
       "id": 1471
     },
@@ -24909,7 +24909,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-11",
       "id": 1472
     },
@@ -24926,7 +24926,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-11",
       "id": 1473
     },
@@ -24960,7 +24960,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-07",
       "id": 1475
     },
@@ -24977,7 +24977,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-08",
       "id": 1476
     },
@@ -24994,7 +24994,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-11",
       "id": 1477
     },
@@ -25011,7 +25011,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-11",
       "id": 1478
     },
@@ -25028,7 +25028,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-11",
+      "checked": "2026-12-12",
       "indexDate": "2026-12-11",
       "id": 1479
     }
@@ -25524,9 +25524,9 @@
     }
   ],
   "lastRefresh": {
-    "attemptedAt": "2026-12-11T17:56:49+08:00",
+    "attemptedAt": "2026-12-12T12:42:59+08:00",
     "status": "partial",
-    "added": 7,
+    "added": 0,
     "sources": [
       {
         "source": "Smart Property Investment",
@@ -25544,7 +25544,7 @@
         "source": "Property Update",
         "status": "ok",
         "observed": 80,
-        "added": 1
+        "added": 0
       },
       {
         "source": "Domain",
@@ -25567,14 +25567,14 @@
       {
         "source": "Public news discovery",
         "status": "ok",
-        "observed": 64,
-        "added": 6
+        "observed": 59,
+        "added": 0
       }
     ],
     "schedule": "Daily 04:00 Asia/Manila",
     "provider": "GitHub Actions"
   },
-  "lastSuccessfulRefresh": "2026-12-11T17:56:49+08:00",
+  "lastSuccessfulRefresh": "2026-12-12T12:42:59+08:00",
   "competitors": [
     {
       "name": "Smart Property Investment",
