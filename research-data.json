@@ -439,6 +439,38 @@
     {
       "competitor": "Property Update",
       "type": "Article",
+      "title": "Melbourne property market forecast for 2026 & 2027 | Separating the fundamentals from the sentiment",
+      "url": "https://propertyupdate.com.au/property-investment-melbourne/",
+      "date": "2026-12-15",
+      "dateStatus": "Verified",
+      "dateBasis": "Publisher archive",
+      "category": "property investment",
+      "sourceType": "Owned",
+      "summary": "",
+      "opportunity": "",
+      "reviewStatus": "Metadata only",
+      "checked": "2026-12-17",
+      "id": 18
+    },
+    {
+      "competitor": "Property Update",
+      "type": "Article",
+      "title": "Sydney property market forecast for 2026 and 2027 | Why the short-term softness is a long-term opportunity",
+      "url": "https://propertyupdate.com.au/property-investment-sydney/",
+      "date": "2026-12-15",
+      "dateStatus": "Verified",
+      "dateBasis": "Publisher archive",
+      "category": "property investment",
+      "sourceType": "Owned",
+      "summary": "",
+      "opportunity": "",
+      "reviewStatus": "Metadata only",
+      "checked": "2026-12-17",
+      "id": 19
+    },
+    {
+      "competitor": "Property Update",
+      "type": "Article",
       "title": "This week’s Australian Property Market Update – Latest Data, State by State December 15th 2026",
       "date": "2026-12-14",
       "sourceType": "Owned",
@@ -451,7 +483,7 @@
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
       "originalDateText": "2026-10-26",
-      "id": 18
+      "id": 20
     },
     {
       "competitor": "Property Update",
@@ -468,7 +500,7 @@
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
       "originalDateText": "2026-10-16",
-      "id": 19
+      "id": 21
     },
     {
       "competitor": "Property Update",
@@ -484,7 +516,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 20
+      "id": 22
     },
     {
       "competitor": "Smart Property Investment",
@@ -500,7 +532,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 21
+      "id": 23
     },
     {
       "competitor": "Smart Property Investment",
@@ -516,7 +548,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 22
+      "id": 24
     },
     {
       "competitor": "Smart Property Investment",
@@ -532,7 +564,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 23
+      "id": 25
     },
     {
       "competitor": "Smart Property Investment",
@@ -548,7 +580,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 24
+      "id": 26
     },
     {
       "competitor": "Property Update",
@@ -564,7 +596,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 25
+      "id": 27
     },
     {
       "competitor": "Property Update",
@@ -580,7 +612,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 26
+      "id": 28
     },
     {
       "competitor": "Property Update",
@@ -596,7 +628,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 27
+      "id": 29
     },
     {
       "competitor": "Property Update",
@@ -612,7 +644,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 28
+      "id": 30
     },
     {
       "competitor": "Property Update",
@@ -629,7 +661,7 @@
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
       "originalDateText": "2026-10-24",
-      "id": 29
+      "id": 31
     },
     {
       "competitor": "Property Update",
@@ -645,7 +677,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 30
+      "id": 32
     },
     {
       "competitor": "Your Investment Property",
@@ -661,7 +693,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-11",
-      "id": 31
+      "id": 33
     },
     {
       "competitor": "Property Update",
@@ -677,7 +709,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 32
+      "id": 34
     },
     {
       "competitor": "Property Update",
@@ -693,7 +725,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-16",
-      "id": 33
+      "id": 35
     },
     {
       "competitor": "Your Investment Property",
@@ -709,7 +741,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-10",
-      "id": 34
+      "id": 36
     },
     {
       "competitor": "Property Update",
@@ -725,7 +757,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 35
+      "id": 37
     },
     {
       "competitor": "Smart Property Investment",
@@ -741,7 +773,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 36
+      "id": 38
     },
     {
       "competitor": "Smart Property Investment",
@@ -757,7 +789,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 37
+      "id": 39
     },
     {
       "competitor": "Smart Property Investment",
@@ -773,7 +805,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 38
+      "id": 40
     },
     {
       "competitor": "Property Update",
@@ -789,7 +821,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 39
+      "id": 41
     },
     {
       "competitor": "Property Update",
@@ -805,7 +837,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-13",
-      "id": 40
+      "id": 42
     },
     {
       "competitor": "Property Update",
@@ -821,7 +853,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 41
+      "id": 43
     },
     {
       "competitor": "Property Update",
@@ -837,7 +869,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 42
+      "id": 44
     },
     {
       "competitor": "Smart Property Investment",
@@ -853,7 +885,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 43
+      "id": 45
     },
     {
       "competitor": "Smart Property Investment",
@@ -869,7 +901,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 44
+      "id": 46
     },
     {
       "competitor": "Smart Property Investment",
@@ -885,7 +917,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 45
+      "id": 47
     },
     {
       "competitor": "Your Investment Property",
@@ -901,7 +933,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-10",
-      "id": 46
+      "id": 48
     },
     {
       "competitor": "Property Update",
@@ -917,7 +949,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 47
+      "id": 49
     },
     {
       "competitor": "realestate.com.au",
@@ -933,7 +965,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-10",
-      "id": 48
+      "id": 50
     },
     {
       "competitor": "Property Update",
@@ -949,7 +981,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 49
+      "id": 51
     },
     {
       "competitor": "Smart Property Investment",
@@ -965,7 +997,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 50
+      "id": 52
     },
     {
       "competitor": "Smart Property Investment",
@@ -981,7 +1013,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 51
+      "id": 53
     },
     {
       "competitor": "Smart Property Investment",
@@ -997,7 +1029,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 52
+      "id": 54
     },
     {
       "competitor": "Smart Property Investment",
@@ -1013,7 +1045,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 53
+      "id": 55
     },
     {
       "competitor": "Property Update",
@@ -1029,7 +1061,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 54
+      "id": 56
     },
     {
       "competitor": "SQM Research",
@@ -1045,7 +1077,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 55
+      "id": 57
     },
     {
       "competitor": "Property Update",
@@ -1062,23 +1094,7 @@
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
       "originalDateText": "2026-10-19",
-      "id": 56
-    },
-    {
-      "competitor": "Property Update",
-      "type": "Article",
-      "title": "Melbourne property market forecast for 2026 & 2027 | Separating the fundamentals from the sentiment",
-      "url": "https://propertyupdate.com.au/property-investment-melbourne/",
-      "date": "2026-12-07",
-      "dateStatus": "Verified",
-      "dateBasis": "Publisher archive",
-      "category": "property investment",
-      "sourceType": "Owned",
-      "summary": "",
-      "opportunity": "",
-      "reviewStatus": "Metadata only",
-      "checked": "2026-12-16",
-      "id": 57
+      "id": 58
     },
     {
       "competitor": "Property Update",
@@ -1094,22 +1110,6 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-17",
-      "id": 58
-    },
-    {
-      "competitor": "Property Update",
-      "type": "Article",
-      "title": "Sydney property market forecast for 2026 and 2027 | Why the short-term softness is a long-term opportunity",
-      "url": "https://propertyupdate.com.au/property-investment-sydney/",
-      "date": "2026-12-07",
-      "dateStatus": "Verified",
-      "dateBasis": "Publisher archive",
-      "category": "property investment",
-      "sourceType": "Owned",
-      "summary": "",
-      "opportunity": "",
-      "reviewStatus": "Metadata only",
-      "checked": "2026-12-16",
       "id": 59
     },
     {
@@ -1542,7 +1542,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "id": 86
     },
     {
@@ -2680,7 +2680,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "id": 157
     },
     {
@@ -3769,7 +3769,7 @@
       "summary": "",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "id": 225
     },
     {
@@ -6503,7 +6503,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "originalDateText": "SEPTEMBER 30 2026",
       "id": 389
     },
@@ -7777,7 +7777,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "originalDateText": "SEPTEMBER 16 2026",
       "id": 464
     },
@@ -8352,7 +8352,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "originalDateText": "SEPTEMBER 09 2026",
       "id": 498
     },
@@ -11086,7 +11086,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "originalDateText": "AUGUST 04 2026",
       "id": 659
     },
@@ -13653,7 +13653,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "originalDateText": "JULY 01 2026",
       "id": 810
     },
@@ -14299,7 +14299,7 @@
       "dateBasis": "Publisher archive",
       "dateStatus": "Verified",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "originalDateText": "JUNE 24 2026",
       "id": 848
     },
@@ -25619,7 +25619,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-15",
+      "checked": "2026-12-17",
       "indexDate": "2026-12-14",
       "id": 1515
     },
@@ -26642,15 +26642,15 @@
     }
   ],
   "lastRefresh": {
-    "attemptedAt": "2026-12-17T04:31:13+08:00",
-    "status": "partial",
-    "added": 8,
+    "attemptedAt": "2026-12-17T09:15:01+08:00",
+    "status": "ok",
+    "added": 0,
     "sources": [
       {
         "source": "Smart Property Investment",
         "status": "ok",
         "observed": 30,
-        "added": 4
+        "added": 0
       },
       {
         "source": "Your Investment Property",
@@ -26666,8 +26666,8 @@
       },
       {
         "source": "Domain",
-        "status": "error",
-        "error": "HTTP Error 403: Forbidden",
+        "status": "ok",
+        "observed": 10,
         "added": 0
       },
       {
@@ -26686,13 +26686,13 @@
         "source": "Public news discovery",
         "status": "ok",
         "observed": 53,
-        "added": 4
+        "added": 0
       }
     ],
     "schedule": "Daily 04:00 Asia/Manila",
     "provider": "GitHub Actions"
   },
-  "lastSuccessfulRefresh": "2026-12-17T04:31:13+08:00",
+  "lastSuccessfulRefresh": "2026-12-17T09:15:01+08:00",
   "competitors": [
     {
       "name": "Smart Property Investment",
