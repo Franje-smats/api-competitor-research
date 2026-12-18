@@ -26275,7 +26275,7 @@
       "opportunity": "",
       "reviewStatus": "Metadata only",
       "checked": "2026-12-19",
-      "indexDate": "2026-12-17",
+      "indexDate": "2026-12-16",
       "id": 1554
     },
     {
@@ -27212,9 +27212,9 @@
     }
   ],
   "lastRefresh": {
-    "attemptedAt": "2026-12-19T01:01:31+08:00",
+    "attemptedAt": "2026-12-19T07:16:34+08:00",
     "status": "partial",
-    "added": 13,
+    "added": 0,
     "sources": [
       {
         "source": "Smart Property Investment",
@@ -27232,7 +27232,7 @@
         "source": "Property Update",
         "status": "ok",
         "observed": 80,
-        "added": 2
+        "added": 0
       },
       {
         "source": "Domain",
@@ -27244,7 +27244,7 @@
         "source": "realestate.com.au",
         "status": "ok",
         "observed": 15,
-        "added": 1
+        "added": 0
       },
       {
         "source": "SQM Research",
@@ -27255,14 +27255,14 @@
       {
         "source": "Public news discovery",
         "status": "ok",
-        "observed": 63,
-        "added": 10
+        "observed": 60,
+        "added": 0
       }
     ],
     "schedule": "Daily 04:00 Asia/Manila",
     "provider": "GitHub Actions"
   },
-  "lastSuccessfulRefresh": "2026-12-19T01:01:31+08:00",
+  "lastSuccessfulRefresh": "2026-12-19T07:16:34+08:00",
   "competitors": [
     {
       "name": "Smart Property Investment",
