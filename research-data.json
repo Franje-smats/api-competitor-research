@@ -26222,7 +26222,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-17",
+      "checked": "2026-12-22",
       "indexDate": "2026-12-15",
       "id": 1552
     },
@@ -26664,7 +26664,7 @@
       "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
       "opportunity": "",
       "reviewStatus": "Metadata only",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "indexDate": "2026-12-17",
       "id": 1578
     },
@@ -27330,6 +27330,40 @@
       "checked": "2026-12-22",
       "indexDate": "2026-12-21",
       "id": 1617
+    },
+    {
+      "competitor": "The Urban Developer",
+      "type": "Mention",
+      "title": "WA’s Ageing Population Fuels New Wave of Seniors Housing Development - The Urban Developer",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEJSbmp4MV9UZHNLMGNXRlA0dG1lM01qaEdnbWZJdndBXzJfMVl4VE04ai1FRGotYzRhSFZhQWk4aVBYX0ZoUE1VMVZYdnl2b01zdDNVdTV4ZkNicVQ1Ym1QTzdiU1FEWUJ5MzRzLXhJWkxIbHF0SVlTdmtnY0c3d1R6cHJaTEFOd0c3akJmMTZzdXk2cVBlNWdlU3BBcFJmNHZEYlMxOEQzMDl5OVdRWWxlTFlubV8ySVVIenJPQWFFNm9TY2VLU2xXdw?oc=5",
+      "date": null,
+      "dateStatus": "Unverified",
+      "dateBasis": "News index timestamp; original page date not verified",
+      "category": "",
+      "sourceType": "Indexed news · Needs review",
+      "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
+      "opportunity": "",
+      "reviewStatus": "Metadata only",
+      "checked": "2026-12-22",
+      "indexDate": "2026-12-22",
+      "id": 1618
+    },
+    {
+      "competitor": "The Urban Developer",
+      "type": "Mention",
+      "title": "Gold Refinery Pitched for Sydney Inner-City Hipster Heartland - The Urban Developer",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZTBfWUVFU19uVV85YmI1aHZGdHh1ZWVOcnpvQ2NidUdvdTJXQ0p5WktQVWlwbU1xTjR5bVlaNzc0UUI2YS1mdnNwcG50azhoeDJZWDVWMHdudkd2QjRHYndWdW1LNGdsMjdNMDRlanV3MFNOWHRYem9qbnFhMEN1VlR3ZHlZdXFYazVEdWIwQVh3TXNNU004VVd3SURydC1NQW9NWA?oc=5",
+      "date": null,
+      "dateStatus": "Unverified",
+      "dateBasis": "News index timestamp; original page date not verified",
+      "category": "",
+      "sourceType": "Indexed news · Needs review",
+      "summary": "Public news-index discovery. Relevance and original publication date require review; this is not a verified independent mention.",
+      "opportunity": "",
+      "reviewStatus": "Metadata only",
+      "checked": "2026-12-22",
+      "indexDate": "2026-12-22",
+      "id": 1619
     }
   ],
   "crawlLog": [
@@ -27823,33 +27857,33 @@
     }
   ],
   "lastRefresh": {
-    "attemptedAt": "2026-12-22T04:31:48+08:00",
-    "status": "ok",
-    "added": 29,
+    "attemptedAt": "2026-12-22T09:56:31+08:00",
+    "status": "partial",
+    "added": 2,
     "sources": [
       {
         "source": "Smart Property Investment",
         "status": "ok",
         "observed": 30,
-        "added": 4
+        "added": 0
       },
       {
         "source": "Your Investment Property",
         "status": "ok",
         "observed": 54,
-        "added": 3
+        "added": 0
       },
       {
         "source": "Property Update",
         "status": "ok",
         "observed": 80,
-        "added": 4
+        "added": 0
       },
       {
         "source": "Domain",
-        "status": "ok",
-        "observed": 10,
-        "added": 1
+        "status": "error",
+        "error": "HTTP Error 403: Forbidden",
+        "added": 0
       },
       {
         "source": "realestate.com.au",
@@ -27866,14 +27900,14 @@
       {
         "source": "Public news discovery",
         "status": "ok",
-        "observed": 49,
-        "added": 17
+        "observed": 51,
+        "added": 2
       }
     ],
     "schedule": "Daily 04:00 Asia/Manila",
     "provider": "GitHub Actions"
   },
-  "lastSuccessfulRefresh": "2026-12-22T04:31:48+08:00",
+  "lastSuccessfulRefresh": "2026-12-22T09:56:31+08:00",
   "competitors": [
     {
       "name": "Smart Property Investment",
