@@ -29118,9 +29118,9 @@
     }
   ],
   "lastRefresh": {
-    "attemptedAt": "2027-01-02T03:11:33+08:00",
+    "attemptedAt": "2027-01-02T09:01:17+08:00",
     "status": "partial",
-    "added": 2,
+    "added": 0,
     "sources": [
       {
         "source": "Smart Property Investment",
@@ -29138,7 +29138,7 @@
         "source": "Property Update",
         "status": "ok",
         "observed": 80,
-        "added": 2
+        "added": 0
       },
       {
         "source": "Domain",
@@ -29168,7 +29168,7 @@
     "schedule": "Daily 04:00 Asia/Manila",
     "provider": "GitHub Actions"
   },
-  "lastSuccessfulRefresh": "2027-01-02T03:11:33+08:00",
+  "lastSuccessfulRefresh": "2027-01-02T09:01:17+08:00",
   "competitors": [
     {
       "name": "Smart Property Investment",
